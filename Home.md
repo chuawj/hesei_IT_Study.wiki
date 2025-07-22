@@ -6,4 +6,4 @@ Welcome to the hesei_IT_Study wiki!
 - ##(부제목)
 - ###(부부제목)
 - -(글머리 기호)
-- ```c```(C언어)
+- '```c ```'(C언어)
